@@ -11,6 +11,13 @@
 
 > 1. Off the heat now; do not stir, so the scorched bottom stays put. 2. Spoon only the top fluffy rice into a warm bowl, stopping 2 cm above the dark layer. 3. Lay a dry bread slice on top, cover 5 minutes, discard it, then fork-fluff.
 
+## Why this order
+
+Stirring is the one move that ruins the whole pot, so step 1 forbids
+it; step 2 keeps a 2 cm safety margin above the scorched layer; and
+the covered bread slice in step 3 pulls the smoky aroma out of the
+rescued rice before it is discarded and the grains are fork-fluffed.
+
 ## Run it
 
 ```sh
@@ -18,8 +25,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(234 characters; gate limit 280).
+The program validates the entry against the bounty gate (exactly
+three numbered steps, 234 of 280 characters), writes it exactly as
+shown to `/output/entry.txt`, then reads the file back and compares
+it byte for byte before exiting.
 
 ---
 
